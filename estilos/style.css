@@ -1,0 +1,260 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.header-pizzaria {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 8%;
+  background-color: #FFFFFF;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 15px rgba(0, 140, 69, 0.08);
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.logo a {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a1a;
+  text-decoration: none;
+}
+
+.logo a span {
+  color: #008C45;
+}
+
+.nav-menu ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  align-items: center;
+}
+
+.nav-link {
+  color: #666666;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #008C45;
+}
+
+.cart-tab {
+  background-color: #008C45;
+  color: #FFFFFF;
+  padding: 10px 20px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.cart-tab:hover {
+  background-color: #006633;
+  transform: translateY(-1px);
+}
+
+.cart-tab.active {
+  background-color: #006633;
+  box-shadow: 0 4px 12px rgba(0, 140, 69, 0.3);
+}
+
+.conteudo-principal {
+  background-color: #FFFFFF;
+  padding: 40px 8%;
+}
+
+.bloco-apresentacao {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 40px 0;
+}
+
+.texto-apresentacao {
+  flex: 1;
+}
+
+.texto-apresentacao h1 {
+  font-size: 42px;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.texto-apresentacao p {
+  font-size: 16px;
+  color: #666666;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.botao-acao {
+  display: inline-block;
+  background-color: #008C45;
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: opacity 0.2s ease;
+}
+
+.botao-acao:hover {
+  opacity: 0.9;
+}
+
+.imagem-apresentacao {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.imagem-apresentacao img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.grade-destaques {
+  display: flex;
+  gap: 30px;
+  margin-top: 50px;
+  border-top: 1px solid #f0f0f0;
+  padding-top: 40px;
+}
+
+.item-destaque {
+  flex: 1;
+}
+
+.item-destaque span {
+  font-size: 32px;
+}
+
+.item-destaque h3 {
+  margin: 10px 0;
+  color: #1a1a1a;
+}
+
+.item-destaque p {
+  color: #666666;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.secao-secundaria {
+  padding: 60px 0;
+  text-align: center;
+  border-top: 1px solid #f0f0f0;
+}
+
+.secao-secundaria h2 {
+  font-size: 28px;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+}
+
+.secao-secundaria p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 16px;
+  color: #666666;
+  line-height: 1.6;
+}
+
+.bloco-info p {
+  margin-bottom: 10px;
+}
+
+.secao-depoimentos {
+  padding: 60px 8%;
+  background-color: #fafafa;
+  text-align: center;
+  margin: 0 -8.7%;
+  border-top: 1px solid #f0f0f0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.secao-depoimentos h2 {
+  font-size: 28px;
+  color: #1a1a1a;
+  margin-bottom: 40px;
+}
+
+.grade-depoimentos {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card-depoimento {
+  background: #FFFFFF;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  max-width: 360px;
+  flex: 1 1 300px;
+  text-align: left;
+  border-left: 4px solid #008C45;
+}
+
+.card-depoimento p {
+  color: #555555;
+  font-size: 15px;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+.card-depoimento h4 {
+  margin-top: 20px;
+  color: #1a1a1a;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.rodape-pizzaria {
+  background-color: #1a1a1a;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 25px;
+  font-size: 14px;
+}
+
+
+/**parte de responsividade**/
+
+@media (max-width: 768px) {
+  .nav-menu {
+    display: none;
+  }
+
+  .bloco-apresentacao, 
+  .grade-destaques {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .secao-depoimentos {
+    margin: 0 -8.7%;
+    padding: 40px 20px;
+  }
+
+  .grade-depoimentos {
+    flex-direction: column;
+    align-items: center;
+  }
+}
