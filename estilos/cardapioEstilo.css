@@ -1,0 +1,133 @@
+.secao-cardapio {
+  padding: 20px 0;
+}
+
+.titulo-cardapio {
+  font-size: 32px;
+  color: #1a1a1a;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.subtitulo-cardapio {
+  font-size: 16px;
+  color: #666666;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.grade-cardapio {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.card-pizza {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-pizza:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 140, 69, 0.1);
+}
+
+.pizza-imagem img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.pizza-info {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.pizza-info h3 {
+  font-size: 20px;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+}
+
+.pizza-descricao {
+  font-size: 14px;
+  color: #666666;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.pizza-rodape {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.pizza-preco {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.btn-adicionar {
+  background-color: #008C45;
+  color: #FFFFFF;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-adicionar:hover {
+  background-color: #006633;
+}
+
+@media (max-width: 768px) {
+  .titulo-cardapio {
+    font-size: 26px;
+  }
+  
+  .grade-cardapio {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}
+
+/* Estilo base do Popup */
+#popup-notificacao {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #28a745; /* Verde de sucesso, combina com pizza! */
+    color: white;
+    padding: 16px 24px;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    
+    /* Transições para o efeito de sumir/aparecer */
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    pointer-events: none; /* Evita que o usuário clique nele sem querer */
+}
+
+/* Classe que o JavaScript vai adicionar para mostrar o popup */
+#popup-notificacao.mostrar {
+    opacity: 1;
+    transform: translateY(0);
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzaria Bom Sabor</title>
+    <link rel="stylesheet" href="estilos/style.css">
+    <link rel="stylesheet" href="estilos/cardapioEstilo.css">
+</head>
+
+<body>
+    <header class="header-pizzaria">
+        <div class="logo">
+            <img src="imagens/logoBom.png" alt="Logo" style="height: 60px; vertical-align: middle; margin-right: 8px;">
+            <a href="#">Bom<span>Sabor</span></a>
+        </div>
+
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html" class="nav-link">Início</a></li>
+                <li><a href="cardapio.html" class="nav-link active">Cardápio</a></li>
+                <li><a href="sobre.html" class="nav-link">Sobre Nós</a></li>
+                <li>
+                    <a href="carrinho.html" class="nav-link cart-tab" id="aba-carrinho">
+                        <img src="imagens/carrinho.png" alt="Carrinho"
+                            style="height: 30px; vertical-align: middle; margin-right: 8px;">
+                        <span>Carrinho</span>
+                        <span id="valor-carrinho">R$ 0,00</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main class="conteudo-principal">
+        <section class="secao-cardapio">
+            <h2 class="titulo-cardapio">Nosso Cardápio</h2>
+            <p class="subtitulo-cardapio">Escolha entre nossas pizzas artesanais feitas no forno a lenha.</p>
+
+            <div class="grade-cardapio">
+
+                <div class="card-pizza">
+                    <div class="pizza-imagem">
+                        <img src="imagens/margherita.jpg" alt="Pizza Margherita">
+                    </div>
+                    <div class="pizza-info">
+                        <h3>Margherita</h3>
+                        <p class="pizza-descricao">Molho de tomate artesanal, mozzarella de búfala, manjericão fresco e
+                            azeite extravirgem.</p>
+                        <div class="pizza-rodape">
+                            <span class="pizza-preco">R$ 70,00</span>
+                            <button class="btn-adicionar">Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-pizza">
+                    <div class="pizza-imagem">
+                        <img src="imagens/calabresa.jpg" alt="Pizza Calabresa">
+                    </div>
+                    <div class="pizza-info">
+                        <h3>Calabresa</h3>
+                        <p class="pizza-descricao">Molho de tomate, mozzarella, calabresa defumada artesanal, cebola
+                            roxa e azeitonas pretas.</p>
+                        <div class="pizza-rodape">
+                            <span class="pizza-preco">R$ 80,00</span>
+                            <button class="btn-adicionar">Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-pizza">
+                    <div class="pizza-imagem">
+                        <img src="imagens/4queijos.jpg" alt="Pizza Quatro Queijos">
+                    </div>
+                    <div class="pizza-info">
+                        <h3>Quatro Queijos</h3>
+                        <p class="pizza-descricao">Molho de tomate, mozzarella, gorgonzola marcante, provolone defumado
+                            e catupiry original.</p>
+                        <div class="pizza-rodape">
+                            <span class="pizza-preco">R$ 90,00</span>
+                            <button class="btn-adicionar">Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+<div id="popup-notificacao" class="popup-escondido">
+    Pizza adicionada ao carrinho
+</div>
+
+<script src="scripts/cardapioscript.js"></script>
+</body>
+
+</html>

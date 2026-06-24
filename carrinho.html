@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho - Pizzaria Bom Sabor</title>
+    <link rel="stylesheet" href="estilos/carrinhoEstilo.css">
+    <link rel="stylesheet" href="estilos/style.css"
+</head>
+
+<body>
+    <header class="header-pizzaria">
+        <div class="logo">
+            <img src="imagens/logoBom.png" alt="Logo" style="height: 60px; vertical-align: middle; margin-right: 8px;">
+            <a href="#">Bom<span>Sabor</span></a>
+        </div>
+
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html" class="nav-link">Início</a></li>
+                <li><a href="cardapio.html" class="nav-link">Cardápio</a></li>
+                <li><a href="sobre.html" class="nav-link">Sobre Nós</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<main class="conteudo-carrinho">
+        <div class="container-carrinho">
+            <div class="itens-carrinho">
+                <h2>Seu Carrinho</h2>
+                
+                <div class="item-pizza">
+                    <img src="imagens/margherita.jpg" alt="Pizza Margherita" class="imagem-pizza-carrinho">
+                    <div class="detalhes-pizza">
+                        <h3>Pizza Margherita</h3>
+                        <p class="descricao-pizza">Molho de tomate fresco, muzzarela de búfala, manjericão e azeite.</p>
+                        <span class="preco-unitario">R$ 70,00</span>
+                    </div>
+                    <div class="controle-quantidade">
+                        <button class="btn-qtd">-</button>
+                        <span class="qtd-numero">1</span>
+                        <button class="btn-qtd">+</button>
+                    </div>
+                    <div class="preco-total-item">
+                        R$ 70,00
+                    </div>
+                    <button class="btn-remover">&times;</button>
+                </div>
+
+                <div class="item-pizza">
+                    <img src="imagens/calabresa.jpg" alt="Pizza Calabresa" class="imagem-pizza-carrinho">
+                    <div class="detalhes-pizza">
+                        <h3>Pizza Calabresa</h3>
+                        <p class="descricao-pizza">Molho de tomate, muzzarela, calabresa defumada e cebola.</p>
+                        <span class="preco-unitario">R$ 80,00</span>
+                    </div>
+                    <div class="controle-quantidade">
+                        <button class="btn-qtd">-</button>
+                        <span class="qtd-numero">2</span>
+                        <button class="btn-qtd">+</button>
+                    </div>
+                    <div class="preco-total-item">
+                        R$ 160,00
+                    </div>
+                    <button class="btn-remover">&times;</button>
+                </div>
+            </div>
+
+            <aside class="resumo-carrinho">
+                <h3>Resumo do Pedido</h3>
+                <div class="linha-resumo">
+                    <span>Subtotal</span>
+                    <span>R$ 230,00</span>
+                </div>
+                <div class="linha-resumo">
+                    <span>Taxa de entrega</span>
+                    <span>R$ 7,00</span>
+                </div>
+                <hr class="divisor-resumo">
+                <div class="linha-resumo total">
+                    <span>Total</span>
+                    <span>R$ 237,00</span>
+                </div>
+                <button class="btn-finalizar">Finalizar Pedido</button>
+                <a href="cardapio.html" class="btn-continuar">Continuar Comprando</a>
+            </aside>
+        </div>
+    </main>
+</body>
+</html>

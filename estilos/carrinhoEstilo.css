@@ -1,0 +1,241 @@
+/* Layout da página de carrinho */
+.conteudo-carrinho {
+  background-color: #fafafa;
+  padding: 40px 8%;
+  min-height: calc(100vh - 180px);
+}
+
+.container-carrinho {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.itens-carrinho {
+  flex: 2;
+  background-color: #FFFFFF;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+}
+
+.itens-carrinho h2 {
+  font-size: 24px;
+  color: #1a1a1a;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 15px;
+}
+
+.item-pizza {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #f0f0f0;
+  position: relative;
+}
+
+.item-pizza:last-child {
+  border-bottom: none;
+}
+
+.imagem-pizza-carrinho {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.detalhes-pizza {
+  flex: 1;
+}
+
+.detalhes-pizza h3 {
+  font-size: 18px;
+  color: #1a1a1a;
+  margin-bottom: 5px;
+}
+
+.descricao-pizza {
+  font-size: 13px;
+  color: #666666;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.preco-unitario {
+  font-size: 14px;
+  color: #008C45;
+  font-weight: 600;
+}
+
+.controle-quantidade {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #f5f5f5;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+.btn-qtd {
+  background: none;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  color: #666666;
+  cursor: pointer;
+  padding: 0 5px;
+  transition: color 0.2s;
+}
+
+.btn-qtd:hover {
+  color: #008C45;
+}
+
+.qtd-numero {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a1a;
+  min-width: 15px;
+  text-align: center;
+}
+
+.preco-total-item {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a1a;
+  min-width: 90px;
+  text-align: right;
+}
+
+.btn-remover {
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: #cccccc;
+  cursor: pointer;
+  transition: color 0.2s;
+  padding: 0 5px;
+}
+
+.btn-remover:hover {
+  color: #dc3545;
+}
+
+.resumo-carrinho {
+  flex: 1;
+  background-color: #FFFFFF;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+  position: sticky;
+  top: 100px;
+}
+
+.resumo-carrinho h3 {
+  font-size: 20px;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+}
+
+.linha-resumo {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 15px;
+  color: #666666;
+}
+
+.divisor-resumo {
+  border: 0;
+  border-top: 1px solid #f0f0f0;
+  margin: 15px 0;
+}
+
+.linha-resumo.total {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 25px;
+}
+
+.linha-resumo.total span:last-child {
+  color: #008C45;
+}
+
+/* Botões de Ação */
+.btn-finalizar {
+  display: block;
+  width: 100%;
+  background-color: #008C45;
+  color: #FFFFFF;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  text-align: center;
+}
+
+.btn-finalizar:hover {
+  background-color: #006633;
+}
+
+.btn-continuar {
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+  color: #666666;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.btn-continuar:hover {
+  color: #008C45;
+}
+
+/* Responsividade elementos */
+@media (max-width: 992px) {
+  .container-carrinho {
+    flex-direction: column;
+  }
+  
+  .resumo-carrinho {
+    width: 100%;
+    position: static;
+  }
+}
+
+@media (max-width: 576px) {
+  .conteudo-carrinho {
+    padding: 20px 4%;
+  }
+
+  .item-pizza {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .imagem-pizza-carrinho {
+    width: 70px;
+    height: 70px;
+  }
+
+  .preco-total-item {
+    flex-width: 100%;
+    text-align: left;
+    margin-top: 5px;
+  }
+  
+  .btn-remover {
+    position: absolute;
+    top: 15px;
+    right: 0;
+  }
+}
