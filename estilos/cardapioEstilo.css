@@ -93,24 +93,11 @@
   background-color: #006633;
 }
 
-@media (max-width: 768px) {
-  .titulo-cardapio {
-    font-size: 26px;
-  }
-  
-  .grade-cardapio {
-    grid-template-columns: 1fr;
-    max-width: 400px;
-    margin: 0 auto;
-  }
-}
-
-/* Estilo base do Popup */
 #popup-notificacao {
     position: fixed;
     bottom: 20px;
     right: 20px;
-    background-color: #28a745; /* Verde de sucesso, combina com pizza! */
+    background-color: #28a745;
     color: white;
     padding: 16px 24px;
     border-radius: 8px;
@@ -118,15 +105,12 @@
     font-weight: bold;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     z-index: 1000;
-    
-    /* Transições para o efeito de sumir/aparecer */
     opacity: 0;
     transform: translateY(20px);
     transition: opacity 0.4s ease, transform 0.4s ease;
-    pointer-events: none; /* Evita que o usuário clique nele sem querer */
+    pointer-events: none;
 }
 
-/* Classe que o JavaScript vai adicionar para mostrar o popup */
 #popup-notificacao.mostrar {
     opacity: 1;
     transform: translateY(0);

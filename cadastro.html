@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <link rel="icon" type="image/jpeg" href="imagens/logo.jpeg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro express</title>
+  <link rel="stylesheet" href="estilos/style.css">
+  <link rel="stylesheet" href="estilos/cadastroEstilo.css">
+</head>
+<body>
+ <header class="header-pizzaria">
+        <div class="logo">
+            <img src="imagens/logoBom.png" alt="Logo" style="height: 60px; vertical-align: middle; margin-right: 8px;">
+            <a href="index.html">Bom<span>Sabor</span></a>
+        </div>
+
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html" class="nav-link">Início</a></li>
+                <li><a href="cardapio.html" class="nav-link">Cardápio</a></li>
+                <li><a href="sobre.html" class="nav-link">Sobre Nós</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="conteudo">
+      <section class="apresentacao">
+        <h2>Faça o cadastro rápido e finalize seu pedido!</h2>
+        <p>Preencha todos os campos e depois é só esperar pra sentir o gostinho das melhores pizzas da região!</p>
+        <img src="imagens/fundo.jpeg" alt="pizzaria bom sabor" height="500" width="750"> 
+      </section>
+
+      <section class="formulario">
+        <h3>Cadastro para Retirada/Delivery</h3>
+        <form id="form" action="https://httpbin.org/post" method="POST" onsubmit="validarFormulario(event)">
+          <label>Nome</label>
+          <input type="text" id="nome" name="nome">
+
+          <label>Telefone</label>
+          <input type="tel" id="telefone" name="telefone">
+
+          <label>Endereço</label>
+          <input type="text" id="endereco" name="endereco">
+
+          <label>Complemento</label>
+          <input type="text" id="complemento" name="complemento">
+
+          <label>Tipo de residência</label>
+          <div class="grupo-radio">
+            <label><input type="radio" id="resid_casa" name="residencia" value="casa"> Casa</label>
+            <label><input type="radio" id="resid_apto" name="residencia" value="apto"> Apto</label>
+          </div>
+
+          <label>Observações</label>
+          <textarea id="observacao" name="observacao" rows="3"></textarea>
+
+          <label>Retirada ou Delivery?</label>
+          <div class="grupo-radio">
+            <label><input type="radio" id="op_retirada" name="entrega" value="retirada"> Retirada</label>
+            <label><input type="radio" id="op_delivery" name="entrega" value="delivery"> Delivery</label>
+          </div>
+
+          <button type="submit">Finalizar</button>
+        </form>
+      </section>
+    </main>
+
+  <script src="scripts/cadastroscript.js"></script>
+
+</body>
+</html>

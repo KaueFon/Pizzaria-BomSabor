@@ -1,0 +1,102 @@
+.conteudo-sobre {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 8%;
+  color: #333333;
+}
+
+.titulo-principal {
+  font-size: 42px;
+  color: #1a1a1a;
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+  font-weight: 700;
+}
+
+.conteudo-sobre h2 {
+  font-size: 28px;
+  color: #1a1a1a;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.secao-historia {
+  background-color: #ffffff;
+  padding: 20px 0 40px 0;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 50px auto;
+}
+
+.secao-historia p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #666666;
+  margin-bottom: 20px;
+}
+
+.secao-destaques-sobre {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.card-sobre {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  border-top: 4px solid #008C45;
+  transition: transform 0.3s ease;
+}
+
+.card-sobre:hover {
+  transform: translateY(-5px);
+}
+
+.card-sobre h3 {
+  font-size: 20px;
+  color: #1a1a1a;
+  margin-bottom: 15px;
+}
+
+.card-sobre p {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #666666;
+}
+
+.secao-mvv {
+  background-color: #fafafa;
+  padding: 50px 40px;
+  border-radius: 16px;
+  margin-bottom: 60px;
+}
+
+.grade-mvv {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.item-mvv {
+  flex: 1;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  border-left: 3px solid #008C45;
+}
+
+.item-mvv h4 {
+  font-size: 18px;
+  color: #008C45;
+  margin-bottom: 10px;
+}
+
+.item-mvv p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555555;
+}

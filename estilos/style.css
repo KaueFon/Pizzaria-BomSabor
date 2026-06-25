@@ -233,28 +233,3 @@
   padding: 25px;
   font-size: 14px;
 }
-
-
-/**parte de responsividade**/
-
-@media (max-width: 768px) {
-  .nav-menu {
-    display: none;
-  }
-
-  .bloco-apresentacao, 
-  .grade-destaques {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .secao-depoimentos {
-    margin: 0 -8.7%;
-    padding: 40px 20px;
-  }
-
-  .grade-depoimentos {
-    flex-direction: column;
-    align-items: center;
-  }
-}
